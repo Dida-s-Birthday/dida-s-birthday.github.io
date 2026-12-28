@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>كل سنة وإنتي طيبة</title>
+<meta name="claude:search" content="Arabic birthday greeting website for a fiancée. Blow out the candles on a cake by tapping them, then open a love letter. Deep plum night design with candlelight gold.">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Great+Vibes&family=Dancing+Script:wght@500&family=Cormorant+Garamond:ital,wght@1,500&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#2a1233;--deep:#1d0b25;--ink:#fbeef0;--rose:#e89bb0;--gold:#f4c56a;--paper:#fff6ec;--paperink:#4a1f3d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Tajawal,Tahoma,sans-serif;line-height:1.9;text-align:center}
+section{padding:64px 20px;max-width:640px;margin:auto}
+h1{font-family:Amiri,serif;font-size:clamp(2.8rem,13vw,5.5rem);line-height:1.5;color:var(--gold)}
+h2{font-family:Amiri,serif;font-size:2rem;margin-bottom:12px}
+.cake{width:min(300px,80vw);margin:48px auto 16px}
+.candles{display:flex;justify-content:center;gap:34px;direction:ltr}
+.c{background:none;border:0;width:30px;height:100px;cursor:pointer;position:relative}
+.c::after{content:"";position:absolute;bottom:0;left:10px;width:10px;height:58px;border-radius:3px;background:repeating-linear-gradient(45deg,var(--paper) 0 6px,var(--rose) 6px 12px)}
+.c i{position:absolute;bottom:62px;left:7px;width:16px;height:30px;border-radius:50% 50% 50% 50%/65% 65% 35% 35%;background:var(--gold);box-shadow:0 0 30px 10px #f4c56a66;animation:f .9s infinite alternate}
+.c.out i{opacity:0;animation:none;transition:opacity .4s}
+@keyframes f{to{transform:scale(.85,1.1) rotate(4deg)}}
+.tier{height:70px;border-radius:12px 12px 4px 4px;background:var(--rose);border-top:18px solid var(--paper)}
+.top{margin:0 40px}
+.low{background:#b9567c}
+.open{font:700 1.1rem Tajawal,sans-serif;background:var(--gold);color:var(--deep);border:0;border-radius:40px;padding:14px 32px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+details{background:var(--paper);color:var(--paperink);border-radius:10px;margin-top:16px;text-align:right;font-size:1.15rem}
+summary{cursor:pointer;padding:18px 22px;font:700 1.35rem Amiri,serif}
+details p{padding:14px 22px 22px;border-top:1px solid #e89bb077}
+summary:focus-visible{outline:3px solid var(--gold)}
+.band{background:var(--deep)}
+li{list-style:none;padding:20px 0;border-bottom:1px solid #e89bb044;font-size:1.2rem}
+.p{position:fixed;top:-20px;color:var(--rose);pointer-events:none;animation:d 3.5s linear forwards}
+@keyframes d{to{transform:translateY(105vh) rotate(360deg)}}
+#gate{position:fixed;inset:0;z-index:5;background:#4a0b1a;color:#fff6ec;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;overflow:auto}
+#gate[hidden]{display:none}
+#gate h2{margin:0;font-size:2.4rem}
+#pw{font:1.2rem Tajawal,sans-serif;text-align:center;border:0;border-radius:40px;padding:12px 20px;width:min(260px,100%);background:#fff6ec;color:#4a1f3d}
+#pw:focus-visible{outline:3px solid var(--gold)}
+.gifts{background:#fdf7f4;color:#4a0b1a;max-width:none;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.3rem}
+.gifts>*{max-width:600px;margin-inline:auto}
+.gifts h2{font:500 2.5rem/1.5 'Dancing Script',cursive}
+.ban{background:#4a0b1a;color:#fff6ec;border-radius:18px;padding:20px;margin-block:20px}
+.ban b{display:block;text-transform:uppercase;letter-spacing:.25em;font-weight:500}
+.ban span{font-family:'Dancing Script',cursive;color:var(--gold)}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-block:20px}
+figure{background:#4a0b1a;color:#fff6ec;border-radius:14px;overflow:hidden;font-style:italic;font-size:1.05rem}
+.gal img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
+figcaption{padding:10px 8px}
+.gifts video{display:block;width:100%;border-radius:14px}
+.main{display:block;width:min(420px,100%);margin:0 auto 24px;border:6px solid var(--paper);border-radius:999px 999px 10px 10px}
+#gate h2{font:400 clamp(3rem,16vw,4.5rem)/1.3 'Great Vibes',cursive;color:var(--gold)}
+#gate label,#gate .open{font:italic 500 1.35rem 'Cormorant Garamond',serif}
+body,.open,#pw{font-family:Amiri,serif}
+#intro{position:fixed;inset:0;z-index:4;background:radial-gradient(circle at 50% 0,#54111f,#2a0a15 80%);color:#fff6ec;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;padding:24px;overflow:auto}
+#intro[hidden]{display:none}
+#intro h2{font:500 .95rem 'Cormorant Garamond',Georgia,serif;text-transform:uppercase;letter-spacing:.25em;color:#c9a06a;margin:0}
+#intro p{font:500 clamp(1.8rem,8vw,2.4rem)/1.6 'Dancing Script',cursive;color:#f6d79a;max-width:520px;text-align:center}
+#intro svg{max-width:80%;height:auto;margin:12px 0;filter:drop-shadow(0 14px 20px #0008)}
+#intro .open{font:500 1.1rem 'Cormorant Garamond',Georgia,serif;text-transform:uppercase;letter-spacing:.2em;background:#ffffff08;color:#e8c99a;border:1px solid #c9a06a;width:min(280px,100%)}
+.note{background:#fdf1dc;color:#2a0a15;border:10px dotted #f3ddb8;border-radius:14px;outline:1px dashed #9c7a45;outline-offset:-20px;padding:44px 28px;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:1.45rem;line-height:2.2}
+.note .heart{color:#9b1c32;font-style:normal}
+.note h3{font-size:1.05rem;font-style:normal;text-transform:uppercase;letter-spacing:.2em;color:#4a0b1a;margin-bottom:20px;padding-bottom:10px;border-bottom:1px solid #9c7a45}
+.shabka img{display:block;width:100%}
+.shabka figcaption{font-size:1.35rem;padding:16px}
+.track{background:#541221;color:#fdeef0;border-radius:28px;padding:28px 18px;margin-bottom:24px}
+.disc{width:220px;height:220px;margin:18px auto;border-radius:50%;display:grid;place-items:center;font-size:2rem;color:#8a6a70;background:radial-gradient(circle,#fdf7f4 0 36px,transparent 37px),repeating-radial-gradient(circle,#2f0c15 0 6px,#481a25 7px 8px)}
+.disc.spin{animation:sp 4s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.bar{display:flex;align-items:center;gap:10px;direction:ltr;font-size:1rem}
+.bar input{flex:1;min-width:0;accent-color:#fdeef0}
+#play{width:72px;height:72px;margin-top:16px;border-radius:50%;border:0;background:#b08089;color:#4a0b1a;font-size:1.5rem;cursor:pointer}
+.again{font-size:1.7rem;margin-top:48px;margin-bottom:12px}
+.secret{background:#4a0b1a;color:#fff6ec;text-align:center;margin-top:48px;border-radius:16px}
+.secret summary{list-style:none;font:500 1.2rem 'Cormorant Garamond',serif}
+.secret summary b{display:block;text-transform:uppercase;letter-spacing:.25em;font-weight:500}
+.secret summary span{font-family:'Dancing Script',cursive;color:var(--gold)}
+#mute{position:fixed;left:14px;bottom:14px;z-index:6;border:1px solid #c9a06a;background:#2a0a15;color:#f6d79a;border-radius:30px;padding:8px 16px;font:500 1rem serif;cursor:pointer}
+#mute[hidden]{display:none}
+@media(prefers-reduced-motion:reduce){.c i{animation:none}.p{display:none}}
+.note .story{margin-top:18px;padding-top:18px;border-top:1px solid #9c7a45;font-family:Amiri,serif;font-style:normal}
+#wish p{margin-top:28px;padding:22px;border:1px solid var(--gold);border-radius:18px;background:var(--deep);color:var(--gold);font:700 1.45rem/2 Amiri,serif}
+#wish p[hidden]{display:none}
+.count{background:#4a0b1a;color:#fff6ec;border-radius:18px;padding:24px;margin-top:40px}
+.count b{display:block;font-size:4rem;line-height:1.2;color:var(--gold)}
+.count span,.count small{display:block}
+section img{cursor:zoom-in}
+#zoom{margin:auto;border:0;background:none;max-width:100vw;max-height:100vh;cursor:zoom-out}
+#zoom::backdrop{background:#14050af2}
+#zoom img{display:block;max-width:94vw;max-height:90vh;border-radius:10px}
+</style>
+</head>
+<body>
+<form id="gate" dir="ltr">
+<svg viewBox="0 0 120 84" width="150" aria-hidden="true"><rect x="3" y="3" width="114" height="78" rx="8" fill="#fff6ec"/><path d="M5 8L60 48L115 8M5 79L45 38M115 79L75 38" fill="none" stroke="#c98a8a" stroke-width="3"/><path d="M60 62C38 48 46 32 60 43C74 32 82 48 60 62Z" fill="#4a0b1a"/><text x="60" y="75" text-anchor="middle" font-family="'Great Vibes',cursive" font-size="15" fill="#4a0b1a">Dida</text></svg>
+<h2>just for you</h2>
+<label for="pw">type the password to open it</label>
+<input id="pw" type="password" inputmode="numeric" autocomplete="off">
+<button class="open">unlock</button>
+<p style="opacity:.75">hint: your birthday ♥</p>
+<p id="err" role="alert"></p>
+</form>
+<button type="button" id="mute" hidden>♪ on</button>
+<div id="intro" dir="ltr" hidden>
+<h2>for my favourite person</h2>
+<p>i made you a little world, just us in it</p>
+<svg viewBox="0 0 200 128" width="260" aria-hidden="true"><rect width="200" height="128" rx="5" fill="#681629"/><path d="M3 0H197L100 85Z" fill="#852239"/><circle cx="100" cy="87" r="21" fill="#d9a441" stroke="#8a5f1c" stroke-width="2"/><circle cx="100" cy="87" r="16" fill="none" stroke="#8a5f1c"/><path d="M100 98C84 88 88 76 95 77C98 77 100 80 100 82C100 80 102 77 105 77C112 76 116 88 100 98Z" fill="#6b4310"/><text x="100" y="124" text-anchor="middle" font-family="'Great Vibes',cursive" font-size="20" fill="#f6d79a">Dida</text></svg>
+<button type="button" class="open">open it</button>
+</div>
+<section>
+<img class="main" src="main.jpg" alt="صورتنا سوا">
+<h1 dir="ltr" style="font-family:'Dancing Script',cursive">happy birthday,<br>Farida</h1>
+<p id="hint" dir="ltr">make a wish, then tap the candles to blow them out</p>
+<div class="cake">
+<div class="candles">
+<button class="c" aria-label="طفي الشمعة"><i></i></button>
+<button class="c" aria-label="طفي الشمعة"><i></i></button>
+<button class="c" aria-label="طفي الشمعة"><i></i></button>
+</div>
+<div class="tier top"></div><div class="tier low"></div>
+</div>
+<div id="wish" aria-live="polite"><p dir="rtl" lang="ar" hidden>بتمنى إنك تكوني جنبي دايماً، وربنا يجمعنا على خير، وأفضل متونّس بيكي العمر كله ♥</p></div>
+</section>
+<section>
+<div class="note" dir="ltr">
+<div class="heart">♥</div>
+<h3>to my favourite person</h3>
+<p>I don’t think words will ever be enough to explain how much you mean to me. You have a way of making everything feel better, even on my worst days. I’m so lucky to have you in my life, and I hope you always know how loved you are. No matter what life brings us, I’ll always be grateful for you, for us, and for every little moment we share. ❤️</p>
+<p class="story" dir="rtl" lang="ar">فاكرة أول مرة طلبت أخطبك؟ فكرتك بيوم ما كسّرتي الكوبايات والأطباق، وطلبت منك نتجوز ونبني بيتنا، وتكسّري الأطباق في بيتنا برضه ♥</p>
+</div>
+</section>
+<section class="gifts" dir="ltr">
+<h2>sweet gifts for you</h2>
+<p>everything is right here, just for you</p>
+<div class="ban"><b>our photos</b><span>all four of them</span></div>
+<p><i>four of them, and i could look at each one for hours.</i></p>
+<div class="gal">
+<figure><img src="p1.jpg" alt="صورة لينا سوا" loading="lazy"><figcaption>thumbs up, us two</figcaption></figure>
+<figure><img src="p2.jpg" alt="صورة لينا سوا" loading="lazy"><figcaption>lost in space together</figcaption></figure>
+<figure><img src="p3.jpg" style="object-position:38% 50%" alt="صورة لينا سوا" loading="lazy"><figcaption>my favourite frame</figcaption></figure>
+<figure><img src="p4.jpg" alt="صورة لينا سوا" loading="lazy"><figcaption>proud smiles, side by side</figcaption></figure>
+</div>
+<p><i>the one that sounds like us.</i></p>
+<div class="track">
+<h2>Our Track</h2>
+<div class="disc" aria-hidden="true">♥</div>
+<h2 dir="rtl">ما تغيبش ثواني</h2>
+<p id="sub">وائل جسار</p>
+<div class="bar"><span id="now">0:00</span><input id="seek" type="range" min="0" max="100" value="0" aria-label="seek"><span id="dur">0:00</span></div><button type="button" id="play" aria-label="play or pause">▶︎</button>
+<audio id="song" src="song.mp3" preload="metadata" loop></audio>
+</div>
+<div class="ban"><b>best photo and best day</b><span>the one i keep</span></div>
+<figure class="shabka"><img src="shabka.jpg" alt="يوم شرا الشبكة" loading="lazy"><figcaption>the day we picked our shabka, the day “forever” started to feel real</figcaption></figure>
+<div class="count"><b id="days"></b><span>days since we read al-fatiha</span><small>2 october 2026 ♥</small></div>
+<p class="again"><i>i’d choose you again, and again.</i> ♥</p>
+<p>made with love ♥</p>
+<details class="secret"><summary><b>secret message</b><span>tap to open</span></summary><p>out of everyone in this world, my heart picked you, and it keeps picking you every single day. happy birthday, my love.</p></details>
+</section>
+<dialog id="zoom" aria-label="photo"><img alt=""></dialog>
+<script>
+const PASSWORD='112001';
+const gate=document.getElementById('gate'),secs=document.querySelectorAll('section');
+secs.forEach(s=>s.inert=true);
+gate.onsubmit=e=>{e.preventDefault();const v=document.getElementById('pw').value.trim().replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/\D/g,'').replace(/^(\d\d)(\d\d)(\d{4})$/,(m,d,mo,y)=>+d+''+ +mo+y);if(v.toLowerCase()===PASSWORD.toLowerCase()){gate.hidden=true;document.getElementById('intro').hidden=false;startMusic()}else document.getElementById('err').textContent='wrong password, try again'};
+document.querySelector('#intro button').onclick=()=>{document.getElementById('intro').hidden=true;secs.forEach(s=>s.inert=false);scrollTo(0,0);rain()};
+const au=document.getElementById('song'),pb=document.getElementById('play'),sk=document.getElementById('seek'),disc=document.querySelector('.disc');
+const tm=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+const soon=()=>document.getElementById('sub').textContent='song coming soon';
+au.onerror=soon;
+pb.onclick=()=>au.paused?au.play().catch(soon):au.pause();
+au.onplay=()=>{pb.textContent='❚❚';disc.classList.add('spin')};
+au.onpause=()=>{pb.textContent='▶︎';disc.classList.remove('spin')};
+au.onloadedmetadata=()=>document.getElementById('dur').textContent=tm(au.duration);
+if(au.readyState>0)au.onloadedmetadata();
+au.ontimeupdate=()=>{document.getElementById('now').textContent=tm(au.currentTime);sk.value=au.currentTime/au.duration*100||0};
+sk.oninput=()=>{if(au.duration)au.currentTime=sk.value/100*au.duration};
+let ac,out,loopT;
+const mb=document.getElementById('mute');
+const tune=[[392,.75],[392,.25],[440,1],[392,1],[523,1],[494,2],[392,.75],[392,.25],[440,1],[392,1],[587,1],[523,2],[392,.75],[392,.25],[784,1],[659,1],[523,1],[494,1],[440,2],[698,.75],[698,.25],[659,1],[523,1],[587,1],[523,3]];
+function playTune(){let t=ac.currentTime+.1;for(const[f,b]of tune){const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.12,t+.03);g.gain.exponentialRampToValueAtTime(.001,t+b*.7+.5);o.connect(g).connect(out);o.start(t);o.stop(t+b*.7+.6);t+=b*.7}loopT=setTimeout(playTune,(t-ac.currentTime+1.5)*1000)}
+function startMusic(){const A=window.AudioContext||window.webkitAudioContext;if(!A||ac)return;ac=new A();out=ac.createGain();out.connect(ac.destination);ac.resume();playTune();mb.hidden=false}
+function stopMusic(){if(!ac)return;clearTimeout(loopT);ac.close();ac=null;mb.textContent='♪ off'}
+mb.onclick=()=>{if(ac)stopMusic();else{document.getElementById('song').pause();startMusic();mb.textContent='♪ on'}};
+document.getElementById('song').addEventListener('play',stopMusic);
+const cs=[...document.querySelectorAll('.c')];
+function rain(){for(let i=0;i<40;i++){const e=document.createElement('span');e.className='p';e.textContent=i%3?'♥':'✦';e.style.left=Math.random()*95+'vw';e.style.fontSize=12+Math.random()*22+'px';e.style.animationDelay=Math.random()*1.5+'s';document.body.append(e);setTimeout(()=>e.remove(),5500)}}
+cs.forEach(c=>c.onclick=()=>{if(c.classList.contains('out'))return;c.classList.add('out');if(cs.every(x=>x.classList.contains('out'))){document.getElementById('hint').textContent='may your wish come true';const w=document.querySelector('#wish p');w.hidden=false;w.scrollIntoView({behavior:'smooth',block:'center'});rain()}});
+document.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)rain()},{once:true}));
+const z=document.getElementById('zoom');
+document.querySelectorAll('section img').forEach(i=>{i.tabIndex=0;const open=()=>{const b=z.querySelector('img');b.src=i.src;b.alt=i.alt;z.showModal()};i.onclick=open;i.onkeydown=e=>{if(e.key==='Enter')open()}});
+z.onclick=()=>z.close();
+const n=new Date();document.getElementById('days').textContent=Math.max(0,Math.round((Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())-Date.UTC(2026,9,2))/864e5));
+</script>
+</body>
+</html>
